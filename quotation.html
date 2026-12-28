@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" href="assets/images/future-build-construction-icon.png">
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Quote | Future Build Construction</title>
+  <meta name="description" content="Register your project details to request a construction or engineering quotation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/rtl.css">
+</head>
+<body data-i18n-title="nav.quote">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="announcement-bar" id="announcement-bar">
+    <div class="container announcement-inner">
+      <div class="announcement-links">
+        <a href="tel:+971500000000" class="ltr-text" data-config-phone>+971 50 000 0000</a>
+        <a href="mailto:info@futurebuild-demo.ae" class="ltr-text" data-config-email>info@futurebuild-demo.ae</a>
+        <span data-config-hours>Mon Ã¢â‚¬â€œ Sat: 8:00 AM Ã¢â‚¬â€œ 6:00 PM</span>
+      </div>
+      <button type="button" class="lang-btn" data-lang-toggle data-i18n="nav.langSwitch">Ã˜Â§Ã™â€žÃ˜Â¹Ã˜Â±Ã˜Â¨Ã™Å Ã˜Â©</button>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo"><img src="assets/images/future-build-construction-logo.png" data-config-logo alt="Future Build Construction Logo"></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="quality-hse.html" data-i18n="nav.quality">Quality &amp; HSE</a></li>
+          <li><a href="certifications.html" data-i18n="nav.certifications">Certifications</a></li>
+          <li><a href="news.html" data-i18n="nav.news">News</a></li>
+          <li><a href="careers.html" data-i18n="nav.careers">Careers</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="quotation.html" class="btn btn-primary btn-sm btn-quote-header" data-i18n="nav.quote">Request a Quote</a>
+        <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false">Ã¢ËœÂ°</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a> / <span data-i18n="nav.quote">Request a Quote</span></div>
+        <h1 data-i18n="nav.quote">Request a Quote</h1>
+        <p>Step 1: Register your client details. Step 2: Complete your project scope and BOQ request.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:860px;">
+        <div id="quote-alert" class="alert" role="status" hidden></div>
+
+        <form id="quotation-form" class="form-card" novalidate>
+          <input type="text" name="website_hp" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true">
+
+          <fieldset id="quote-register-step" style="border:0;padding:0;margin:0 0 1.5rem;">
+            <legend style="font-family:var(--font-heading);font-weight:700;margin-bottom:0.85rem;">1. Client Registration (Required Before Quote)</legend>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="companyName">Company Name</label>
+                <input type="text" id="companyName" name="companyName" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="mobile">Mobile Number *</label>
+                <input type="tel" id="mobile" name="mobile" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="country">Country *</label>
+                <input type="text" id="country" name="country" class="form-control" value="United Arab Emirates" required>
+              </div>
+              <div class="form-group">
+                <label for="location">Emirate / Project Location *</label>
+                <input type="text" id="location" name="location" class="form-control" required>
+              </div>
+            </div>
+
+            <label style="display:flex;gap:0.5rem;align-items:flex-start;margin-top:0.9rem;">
+              <input type="checkbox" id="regConfirm" required>
+              <span>Register my contact profile for this quotation request and confirm the privacy notice.</span>
+            </label>
+
+            <div style="margin-top:1rem;">
+              <button type="button" id="continue-quote-btn" class="btn btn-outline-dark">Continue to Quote Details</button>
+            </div>
+          </fieldset>
+
+          <fieldset id="quote-scope-step" style="border:0;padding:0;margin:0;" disabled>
+            <legend style="font-family:var(--font-heading);font-weight:700;margin-bottom:0.85rem;">2. Project Scope &amp; Quotation</legend>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="service">Service Division *</label>
+                <select id="service" name="service" class="form-control" required>
+                  <option value="">Select service</option>
+                  <option value="Building Construction">Building Construction</option>
+                  <option value="Villa Construction">Villa Construction</option>
+                  <option value="Commercial Construction">Commercial Construction</option>
+                  <option value="Industrial Construction">Industrial Construction</option>
+                  <option value="Infrastructure Works">Infrastructure Works</option>
+                  <option value="Fit-Out & Renovation">Fit-Out &amp; Renovation</option>
+                  <option value="MEP Works">MEP Works</option>
+                  <option value="Project Management">Project Management</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="category">Project Category *</label>
+                <select id="category" name="category" class="form-control" required>
+                  <option value="">Select category</option>
+                  <option value="Turnkey">Turnkey</option>
+                  <option value="Structural Only">Structural Only</option>
+                  <option value="Design & Build">Design &amp; Build</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="area">Approximate Area (sq.m / sq.ft)</label>
+                <input type="text" id="area" name="area" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="budget">Estimated Budget (AED)</label>
+                <input type="text" id="budget" name="budget" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="startDate">Target Start Date</label>
+                <input type="date" id="startDate" name="startDate" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="contactMethod">Preferred Contact Method</label>
+                <select id="contactMethod" name="contactMethod" class="form-control">
+                  <option value="Phone">Phone</option>
+                  <option value="Email">Email</option>
+                  <option value="WhatsApp">WhatsApp</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-top:0.85rem;">
+              <label for="description">Scope Description *</label>
+              <textarea id="description" name="description" rows="4" class="form-control" required></textarea>
+            </div>
+
+            <div class="form-group" style="margin-top:0.85rem;">
+              <label for="boq-upload">BOQ / Drawings (Optional, max 5 MB)</label>
+              <input type="file" id="boq-upload" name="boqUpload" class="form-control" accept=".pdf,.dwg,.dxf,.xlsx,.xls,.jpg,.jpeg,.png,.webp">
+            </div>
+
+            <div style="margin-top:1.15rem;">
+              <button type="submit" id="quote-submit" class="btn btn-primary">Submit Quotation Request</button>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>
+          &copy; <span data-config-year>2026</span> Future Build Construction.
+          <span data-i18n="footer.rights">All rights reserved.</span>
+          &middot; <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+          &middot; <a href="terms.html" data-i18n="footer.terms">Terms &amp; Conditions</a>
+        </div>
+        <div class="footer-credit"><a href="#" data-config-credit>Website Designed &amp; Developed by Sky GateX Technology</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/971500000000" target="_blank" rel="noopener" class="whatsapp-float" data-config-wa aria-label="Chat on WhatsApp">WA</a>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/quotation.js"></script>
+</body>
+</html>

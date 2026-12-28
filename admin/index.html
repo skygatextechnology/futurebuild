@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="icon" type="image/png" href="../assets/images/future-build-construction-icon.png">
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Portal | Future Build Construction</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-shell">
+  <header class="admin-topbar">
+    <div class="container admin-topbar-inner">
+      <h1>Future Build Construction Ã¢â‚¬â€ Admin Portal</h1>
+      <div style="display:flex;gap:0.75rem;">
+        <a href="../index.html" class="btn btn-outline-light btn-sm">Public Website</a>
+        <button type="button" id="admin-logout-btn" class="btn btn-primary btn-sm">Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-block:2rem;">
+    <div id="admin-alert" class="alert" role="status" hidden></div>
+
+    <section id="login-view" class="admin-login-wrap">
+      <h2>Staff Sign In</h2>
+      <p style="color:var(--color-text-muted);font-size:0.9rem;">Sign in with your Supabase Auth staff account to view quotations, enquiries, and career applications.</p>
+      <form id="admin-login-form">
+        <div class="form-group">
+          <label for="admin-email">Email</label>
+          <input type="email" id="admin-email" class="form-control" required>
+        </div>
+        <div class="form-group" style="margin-top:0.85rem;">
+          <label for="admin-password">Password</label>
+          <input type="password" id="admin-password" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;margin-top:1.15rem;">Sign In</button>
+      </form>
+    </section>
+
+    <section id="dashboard-view" hidden>
+      <div class="admin-kpis">
+        <div class="kpi-card">
+          <div class="kpi-label">Total Quotations</div>
+          <div class="kpi-value" id="kpi-quotations">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">New Requests</div>
+          <div class="kpi-value" id="kpi-new">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Contact Enquiries</div>
+          <div class="kpi-value" id="kpi-enquiries">0</div>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:0.75rem;">
+        <h2 style="margin:0;">Quotation Requests</h2>
+        <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+          <select id="status-filter" class="form-control" style="max-width:200px;" aria-label="Filter quotations by status">
+            <option value="all">All Statuses</option>
+            <option value="new">new</option>
+            <option value="reviewing">reviewing</option>
+            <option value="quoted">quoted</option>
+            <option value="archived">archived</option>
+          </select>
+          <button type="button" id="export-csv-btn" class="btn btn-outline-dark btn-sm">Export CSV</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Ref</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Service</th>
+              <th>Location</th>
+              <th>Status</th>
+              <th>Internal Notes</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="quotations-tbody"></tbody>
+        </table>
+      </div>
+
+      <h2>Contact Enquiries</h2>
+      <div class="table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Ref</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Message</th>
+              <th>Created</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="enquiries-tbody"></tbody>
+        </table>
+      </div>
+
+      <h2>Career Applications</h2>
+      <div class="table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Ref</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Summary</th>
+              <th>CV File</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="applications-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

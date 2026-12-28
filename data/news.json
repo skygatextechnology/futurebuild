@@ -1,0 +1,74 @@
+[
+  {
+    "id": "article-01",
+    "categoryKey": "Industry Insights",
+    "categoryEn": "Industry Insights",
+    "categoryAr": "رؤى القطاع",
+    "date": "2026-12-10",
+    "titleEn": "How to Choose the Right Construction Contractor",
+    "titleAr": "كيف تختار شركة المقاولات المناسبة",
+    "descEn": "Key criteria for evaluating engineering capacity, safety records, and project delivery.",
+    "descAr": "معايير أساسية لتقييم القدرة الهندسية وسجلات السلامة والتسليم.",
+    "img": "assets/images/news/article-01.webp"
+  },
+  {
+    "id": "article-02",
+    "categoryKey": "Engineering",
+    "categoryEn": "Engineering",
+    "categoryAr": "هندسة",
+    "date": "2026-12-01",
+    "titleEn": "Understanding Villa Construction in the UAE",
+    "titleAr": "دليل بناء الفلل في الإمارات",
+    "descEn": "An overview of design approvals, structural phases, and turnkey timelines.",
+    "descAr": "نظرة عامة على الموافقات الهندسية والمراحل الإنشائية والجدول الزمني.",
+    "img": "assets/images/news/article-02.webp"
+  },
+  {
+    "id": "article-03",
+    "categoryKey": "Safety",
+    "categoryEn": "Safety",
+    "categoryAr": "السلامة",
+    "date": "2026-11-20",
+    "titleEn": "The Importance of Quality Control in Construction",
+    "titleAr": "أهمية مراقبة الجودة في المشاريع الإنشائية",
+    "descEn": "How proactive QA/QC inspections prevent rework and extend building lifespans.",
+    "descAr": "كيف تمنع الفحوصات الاستباقية إعادة العمل وتطيل عمر المباني.",
+    "img": "assets/images/news/article-03.webp"
+  },
+  {
+    "id": "article-04",
+    "categoryKey": "Construction Technology",
+    "categoryEn": "Construction Technology",
+    "categoryAr": "تقنيات البناء",
+    "date": "2026-11-05",
+    "titleEn": "Sustainable Construction Technologies",
+    "titleAr": "تقنيات البناء المستدام",
+    "descEn": "Energy-efficient materials, waste reduction, and green building coordination.",
+    "descAr": "مواد موفرة للطاقة وتقليل النفايات وتنسيق المباني الخضراء.",
+    "img": "assets/images/news/article-04.webp"
+  },
+  {
+    "id": "article-05",
+    "categoryKey": "Safety",
+    "categoryEn": "Safety",
+    "categoryAr": "السلامة",
+    "date": "2026-10-22",
+    "titleEn": "Construction Safety Best Practices",
+    "titleAr": "أفضل ممارسات السلامة في مواقع البناء",
+    "descEn": "Daily toolbox talks, PPE compliance, and hazard mitigation on active sites.",
+    "descAr": "الاجتماعات اليومية للسلامة والالتزام بمعدات الوقاية وتقليل المخاطر.",
+    "img": "assets/images/news/article-05.webp"
+  },
+  {
+    "id": "article-06",
+    "categoryKey": "Project Updates",
+    "categoryEn": "Project Updates",
+    "categoryAr": "إدارة المشاريع",
+    "date": "2026-10-10",
+    "titleEn": "Effective Construction Project Management",
+    "titleAr": "إدارة المشاريع الإنشائية بفعالية",
+    "descEn": "Scheduling, BOQ tracking, and clear stakeholder communication.",
+    "descAr": "الجدولة الزمنية ومتابعة جداول الكميات والتواصل الواضح.",
+    "img": "assets/images/news/article-06.webp"
+  }
+]

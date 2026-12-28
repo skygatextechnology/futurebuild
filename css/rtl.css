@@ -1,0 +1,5 @@
+html[dir="rtl"] body { font-family: "Tajawal", "Cairo", sans-serif; }
+html[dir="rtl"] .page-hero,
+html[dir="rtl"] .card,
+html[dir="rtl"] .feature-box,
+html[dir="rtl"] .form-card { text-align: right; }

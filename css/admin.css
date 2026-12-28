@@ -1,0 +1,82 @@
+.admin-shell {
+  min-height: 100vh;
+  background: var(--color-background);
+}
+.admin-topbar {
+  background: var(--color-primary);
+  color: var(--color-white);
+  padding-block: 0.9rem;
+}
+.admin-topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.admin-topbar h1 {
+  color: var(--color-white);
+  font-size: 1.15rem;
+  margin: 0;
+}
+.admin-login-wrap {
+  max-width: 440px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+.admin-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-block: 1.75rem;
+}
+.kpi-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  border-inline-start: 4px solid var(--color-secondary);
+}
+.kpi-card .kpi-label {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+.kpi-card .kpi-value {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+.table-wrap {
+  overflow-x: auto;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  margin-block-bottom: 2rem;
+}
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.admin-table th,
+.admin-table td {
+  padding: 0.8rem 0.95rem;
+  border-block-end: 1px solid var(--color-border);
+  text-align: start;
+  white-space: nowrap;
+}
+.admin-table th {
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+}
+@media (max-width: 767px) {
+  .admin-kpis { grid-template-columns: 1fr; }
+}

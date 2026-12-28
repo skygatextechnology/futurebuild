@@ -1,0 +1,141 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "projects": "Projects",
+    "quality": "Quality & HSE",
+    "certifications": "Certifications",
+    "news": "News",
+    "careers": "Careers",
+    "contact": "Contact",
+    "quote": "Request a Quote",
+    "langSwitch": "العربية",
+    "backHome": "Back to Home"
+  },
+  "hero": {
+    "kicker": "UAE Construction & Civil Engineering",
+    "title": "Building Excellence. Engineering the Future.",
+    "subtitle": "Turnkey residential villas, commercial towers, industrial facilities, and infrastructure executed with disciplined QA/QC and HSE standards."
+  },
+  "home": {
+    "aboutHeading": "Engineered for Delivery Across the Emirates",
+    "aboutCopy": "Future Build Construction coordinates structural engineering, MEP systems, authority approvals, and site supervision from concept through handover.",
+    "aboutLi1": "Turnkey structural, architectural, and MEP execution",
+    "aboutLi2": "Transparent BOQ tracking and milestone reporting",
+    "aboutLi3": "Strict site safety, PPE compliance, and QA/QC inspections",
+    "profileBtn": "Company Profile",
+    "resourcesBtn": "Resources & Equipment",
+    "divisionsHeading": "Core Contracting Divisions",
+    "allServicesBtn": "View All Services",
+    "detailsBtn": "Details",
+    "s1Badge": "Structural", "s1Title": "Building Construction", "s1Copy": "Reinforced concrete structures, multi-storey developments, and turnkey handover.",
+    "s2Badge": "Residential", "s2Title": "Villa Construction", "s2Copy": "Bespoke luxury villas, townhouses, pools, and thermal-efficient finishes.",
+    "s3Badge": "Commercial", "s3Title": "Commercial Construction", "s3Copy": "Offices, retail hubs, showrooms, and Civil Defense-compliant developments.",
+    "s4Badge": "Industrial", "s4Title": "Industrial Construction", "s4Copy": "Steel warehouses, logistics centers, heavy slabs, and loading bays.",
+    "s5Badge": "Civil", "s5Title": "Infrastructure Works", "s5Copy": "Earthworks, internal roads, drainage, and underground utility networks.",
+    "s6Badge": "Systems", "s6Title": "MEP & Fit-Out", "s6Copy": "HVAC, electrical, firefighting, project management, and interior fit-outs.",
+    "statYears": "Years of combined engineering & site leadership (demo metric).",
+    "statProjects": "Residential, commercial, and industrial scopes planned (demo metric).",
+    "statTeam": "Engineers, supervisors, and trade specialists (demo metric)."
+  },
+  "news": {
+    "title": "Latest News & Articles",
+    "subtitle": "Demonstration articles covering engineering, safety, sustainability, and UAE construction management.",
+    "searchPlaceholder": "Search articles...",
+    "allCategories": "All Categories",
+    "empty": "No matching articles found."
+  },
+  "careers": {
+    "pageTitle": "Careers | Future Build Construction",
+    "heading": "Careers",
+    "subtitle": "Demonstration vacancies only — actual application storage activates after backend configuration.",
+    "demoBadge": "Demo Vacancy",
+    "role1Title": "Civil Engineer", "role1Copy": "Full-time · UAE. Structural supervision, drawings coordination, and site QA/QC.",
+    "role2Title": "Project Manager", "role2Copy": "Full-time · UAE. Schedule control, subcontractor coordination, and client reporting.",
+    "role3Title": "Quantity Surveyor", "role3Copy": "Full-time · UAE. BOQ estimation, variations, and interim payment certificates.",
+    "formHeading": "General Application (Demonstration)",
+    "nameLabel": "Full Name *",
+    "emailLabel": "Email Address *",
+    "summaryLabel": "Role & Experience Summary *",
+    "cvLabel": "CV Upload (PDF/DOCX — Demo only, not uploaded)",
+    "submitBtn": "Submit Application (Demo)"
+  },
+  "resources": {
+    "pageTitle": "Resources & Equipment | Future Build Construction",
+    "heading": "Resources & Equipment",
+    "subtitle": "Configurable overview — replace with verified ownership lists and manpower counts prior to publication.",
+    "teamTitle": "Engineering & Site Team", "teamCopy": "Project managers, civil/MEP engineers, QA/QC inspectors, and HSE officers.",
+    "fleetTitle": "Heavy Machinery Fleet", "fleetCopy": "Excavators, loaders, compactors, tower cranes, and lifting equipment (quantities TBD).",
+    "techTitle": "Tools & Technology", "techCopy": "Digital surveying stations, BIM coordination workstations, and site progress tracking."
+  },
+  "clients": {
+    "pageTitle": "Clients & Partners | Future Build Construction",
+    "title": "Clients & Partners",
+    "note": "Placeholder partner names — replace with authorized client logos.",
+    "slot1": "Client Logo Slot 1 (Demo)",
+    "slot2": "Client Logo Slot 2 (Demo)",
+    "slot3": "Consultant Partner (Demo)",
+    "slot4": "Strategic Supplier (Demo)"
+  },
+  "legal": {
+    "privacyTitle": "Privacy Policy | Future Build Construction",
+    "privacyHeading": "Privacy Policy (Template)",
+    "privacyNote": "Note: This is an editable demonstration template. Legal review is required for applicable UAE and international data-protection obligations before publication.",
+    "p1Heading": "1. Information Collected",
+    "p1Copy": "Contact details, quotation specifications, and optional project attachments submitted through forms.",
+    "p2Heading": "2. Use & Security",
+    "p2Copy": "Demonstration forms validate locally in your browser unless connected to configured backend services.",
+    "p3Heading": "3. Cookies & Analytics",
+    "p3Copy": "Language preference is stored locally using browser localStorage.",
+    "termsTitle": "Terms & Conditions | Future Build Construction",
+    "termsHeading": "Terms & Conditions (Template)",
+    "termsNote": "Note: This is an editable demonstration template requiring legal review before publication.",
+    "t1Heading": "1. Website Use & Intellectual Property",
+    "t1Copy": "All authorized branding, content, and architectural media remain the property of the respective company or licensor.",
+    "t2Heading": "2. Quotation Requests",
+    "t2Copy": "Submitted quotation requests do not constitute a binding contract until formally reviewed, priced, and signed by both parties.",
+    "t3Heading": "3. Limitation of Liability",
+    "t3Copy": "Demonstration figures and placeholder projects are provided for structural preview only."
+  },
+  "notFound": {
+    "pageTitle": "404 Page Not Found | Future Build Construction",
+    "heading": "Page Not Found",
+    "copy": "The page you are looking for may have been moved, renamed, or is temporarily unavailable.",
+    "homeBtn": "Return to Home",
+    "contactBtn": "Contact Us"
+  },
+  "serviceDetail": {
+    "overviewLabel": "Service Overview",
+    "quoteBtn": "Request a Quotation",
+    "buildingTitle": "Building Construction",
+    "buildingSub": "Multi-storey developments, reinforced concrete structures, and complete turnkey execution across the UAE.",
+    "buildingH2": "End-to-End Structural & Architectural Delivery",
+    "buildingCopy": "From excavation and shoring to final authority handover, our building construction division manages structural concrete, blockwork, waterproofing, facades, and MEP coordination under strict QA/QC governance."
+  },
+  "admin": {
+    "title": "Admin Portal | Future Build Construction",
+    "heading": "Future Build Construction — Admin Portal",
+    "publicSite": "Public Website",
+    "signOut": "Sign Out",
+    "signInHeading": "Staff Sign In",
+    "signInCopy": "Sign in with your Supabase Auth staff account to view quotations, enquiries, and career applications.",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "signInBtn": "Sign In",
+    "kpiTotal": "Total Quotations",
+    "kpiNew": "New Requests",
+    "kpiEnquiries": "Contact Enquiries",
+    "quotesHeading": "Quotation Requests",
+    "allStatuses": "All Statuses",
+    "exportCsv": "Export CSV",
+    "enquiriesHeading": "Contact Enquiries",
+    "appsHeading": "Career Applications"
+  },
+  "footer": {
+    "clients": "Clients & Partners",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  }
+}

@@ -1,0 +1,17 @@
+:root {
+  --color-primary: #0f2342;
+  --color-secondary: #c59b27;
+  --color-background: #f5f7fa;
+  --color-surface: #ffffff;
+  --color-border: #dce2ea;
+  --color-text: #1b2430;
+  --color-text-muted: #5c6b7d;
+  --color-white: #ffffff;
+
+  --font-heading: "Montserrat", "Cairo", sans-serif;
+  --font-body: "Inter", "Tajawal", sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --shadow-sm: 0 4px 16px rgba(15, 35, 66, 0.06);
+}
