@@ -24,9 +24,9 @@
       <div class="announcement-links">
         <a href="tel:+971500000000" class="ltr-text" data-config-phone>+971 50 000 0000</a>
         <a href="mailto:info@futurebuild-demo.ae" class="ltr-text" data-config-email>info@futurebuild-demo.ae</a>
-        <span data-config-hours>Mon Ã¢â‚¬â€œ Sat: 8:00 AM Ã¢â‚¬â€œ 6:00 PM</span>
+        <span data-config-hours>Mon – Sat: 8:00 AM – 6:00 PM</span>
       </div>
-      <button type="button" class="lang-btn" data-lang-toggle data-i18n="nav.langSwitch">Ã˜Â§Ã™â€žÃ˜Â¹Ã˜Â±Ã˜Â¨Ã™Å Ã˜Â©</button>
+      <button type="button" class="lang-btn" data-lang-toggle data-i18n="nav.langSwitch">العربية</button>
     </div>
   </div>
 
@@ -50,49 +50,74 @@
       </nav>
       <div class="nav-actions">
         <a href="quotation.html" class="btn btn-primary btn-sm btn-quote-header" data-i18n="nav.quote">Request a Quote</a>
-        <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false">Ã¢ËœÂ°</button>
+        <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
       </div>
     </div>
   </header>
 
   <main id="main-content">
-    <section class="page-hero">
-      <div class="container">
+    <section class="page-hero portfolio-hero">
+      <div class="container portfolio-hero__content">
         <div class="breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a> / <span data-i18n="nav.projects">Projects</span></div>
+        <span class="portfolio-hero__eyebrow">Built with purpose</span>
         <h1 data-i18n="portfolioPage.title">Projects Portfolio</h1>
-        <p data-i18n="portfolioPage.subtitle">Demonstration project records across UAE construction sectors. Replace with verified project data prior to launch.</p>
+        <p data-i18n="portfolioPage.subtitle">Explore our work across residential, commercial, industrial, and infrastructure construction.</p>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section portfolio-section">
       <div class="container">
-        <div class="filter-bar" role="region" aria-label="Project Filters">
-          <input type="search" id="project-search" class="form-control" placeholder="Search projects..." aria-label="Search projects">
-          <select id="filter-category" class="form-control" aria-label="Filter by category">
+        <div class="portfolio-heading">
+          <div>
+            <span class="section-label">Our portfolio</span>
+            <h2>Explore our projects</h2>
+            <p>Browse projects by sector, status, or location.</p>
+          </div>
+        </div>
+        <aside class="portfolio-notice" aria-label="Portfolio information">
+          <span class="portfolio-notice__mark" aria-hidden="true">i</span>
+          <p><strong>Portfolio information</strong> Project records and imagery are demonstrations. Replace them with verified company projects before publication.</p>
+        </aside>
+
+        <div class="filter-bar portfolio-filters" role="region" aria-label="Project Filters">
+          <label class="portfolio-filter" for="project-search">
+            <span>Search projects</span>
+            <input type="search" id="project-search" class="form-control" placeholder="Project name or keyword">
+          </label>
+          <label class="portfolio-filter" for="filter-category">
+            <span>Sector</span>
+            <select id="filter-category" class="form-control">
             <option value="all">All Categories</option>
             <option value="Residential">Residential</option>
             <option value="Commercial">Commercial</option>
             <option value="Industrial">Industrial</option>
             <option value="Infrastructure">Infrastructure</option>
             <option value="Interior Fit-Out">Interior Fit-Out</option>
-          </select>
-          <select id="filter-status" class="form-control" aria-label="Filter by status">
+            </select>
+          </label>
+          <label class="portfolio-filter" for="filter-status">
+            <span>Status</span>
+            <select id="filter-status" class="form-control">
             <option value="all">All Statuses</option>
             <option value="Completed">Completed</option>
             <option value="Ongoing">Ongoing</option>
-          </select>
-          <select id="filter-location" class="form-control" aria-label="Filter by location">
+            </select>
+          </label>
+          <label class="portfolio-filter" for="filter-location">
+            <span>Location</span>
+            <select id="filter-location" class="form-control">
             <option value="all">All Locations</option>
             <option value="Dubai">Dubai</option>
             <option value="Abu Dhabi">Abu Dhabi</option>
             <option value="Sharjah">Sharjah</option>
-          </select>
+            </select>
+          </label>
         </div>
 
-        <div class="grid-4" id="portfolio-grid"></div>
-        <p id="portfolio-empty" class="empty-state" hidden>No matching demonstration projects found.</p>
+        <div class="portfolio-grid" id="portfolio-grid"></div>
+        <p id="portfolio-empty" class="empty-state portfolio-empty" hidden>No matching projects found. Try adjusting your filters.</p>
 
-        <div style="text-align:center;margin-top:2.25rem;">
+        <div class="portfolio-load-more">
           <button type="button" id="load-more-btn" class="btn btn-outline-dark" hidden>Load More Projects</button>
         </div>
       </div>
@@ -112,26 +137,30 @@
 
   <!-- Accessible Project Detail Modal -->
   <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-    <div class="modal-card">
-      <div class="modal-header">
+    <div class="modal-card" tabindex="-1">
+      <div class="project-modal__header">
         <div>
-          <h2 id="modal-title" style="margin:0;">Project Title</h2>
-          <small id="modal-meta" style="color:var(--color-text-muted);"></small>
+          <span class="project-modal__eyebrow">Project overview</span>
+          <h2 id="modal-title">Project Title</h2>
+          <p id="modal-meta" class="project-modal__meta"></p>
         </div>
-        <button type="button" id="modal-close" class="modal-close" aria-label="Close project details">Ã¢Å“â€¢</button>
+        <button type="button" id="modal-close" class="modal-close" aria-label="Close project details">×</button>
       </div>
-      <div class="modal-body">
-        <img id="modal-image" src="" alt="" class="modal-img">
-        <p id="modal-desc"></p>
-        <div class="meta-grid">
-          <div><strong>Area:</strong> <span id="modal-area"></span></div>
-          <div><strong>Duration:</strong> <span id="modal-duration"></span></div>
-          <div><strong>Client:</strong> <span id="modal-client"></span></div>
+      <div class="project-modal__layout">
+        <div class="project-modal__gallery">
+          <img id="modal-image" src="assets/images/banner.png" alt="" class="project-modal__image">
+          <div id="modal-thumbnails" class="project-modal__thumbnails" role="group" aria-label="Project images"></div>
         </div>
-        <h3 style="margin-top:1.25rem;font-size:1rem;">Scope of Work</h3>
-        <ul id="modal-scope" class="check-list"></ul>
-        <div style="margin-top:1.25rem;">
-          <a href="quotation.html" class="btn btn-primary" data-i18n="nav.quote">Request a Quote</a>
+        <div class="project-modal__details">
+          <p id="modal-desc" class="project-modal__description"></p>
+          <div class="project-modal__facts">
+            <div class="project-modal__fact"><span>Area</span><strong id="modal-area"></strong></div>
+            <div class="project-modal__fact"><span>Duration</span><strong id="modal-duration"></strong></div>
+            <div class="project-modal__fact"><span>Client</span><strong id="modal-client"></strong></div>
+          </div>
+          <h3 class="project-modal__section-title">Scope of Work</h3>
+          <ul id="modal-scope" class="project-modal__scope"></ul>
+          <a href="quotation.html" class="btn btn-primary project-modal__action" data-i18n="nav.quote">Request a Quote</a>
         </div>
       </div>
     </div>
@@ -142,8 +171,8 @@
       <div class="footer-bottom">
         <div>
           &copy; <span data-config-year>2026</span> Future Build Construction. <span data-i18n="footer.rights">All rights reserved.</span>
-          Ã‚Â· <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
-          Ã‚Â· <a href="terms.html" data-i18n="footer.terms">Terms & Conditions</a>
+          · <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+          · <a href="terms.html" data-i18n="footer.terms">Terms &amp; Conditions</a>
         </div>
         <div class="footer-credit">
           <a href="#" data-config-credit>Website Designed & Developed by Sky GateX Technology</a>

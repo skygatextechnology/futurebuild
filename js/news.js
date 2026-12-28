@@ -22,18 +22,20 @@
     grid.innerHTML = "";
     filtered.forEach((a) => {
       const card = document.createElement("article");
-      card.className = "card";
+      card.className = "card news-card";
 
       const media = document.createElement("div");
-      media.className = "card-media";
+      const isInfographic = a.imageFit === "contain";
+      media.className = `news-card__media${isInfographic ? " news-card__media--infographic" : ""}`;
       const img = document.createElement("img");
       img.src = a.img;
       img.alt = isAr() ? a.titleAr : a.titleEn;
       img.loading = "lazy";
+      img.className = isInfographic ? "news-card__image news-card__image--contain" : "news-card__image";
       media.appendChild(img);
 
       const body = document.createElement("div");
-      body.className = "card-body";
+      body.className = "news-card__body";
 
       const badge = document.createElement("span");
       badge.className = "badge";

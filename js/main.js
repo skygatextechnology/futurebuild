@@ -43,5 +43,12 @@
         burger.setAttribute("aria-expanded", String(open));
       });
     }
+
+    const heroVideo = document.querySelector(".home-hero__tower");
+    if (heroVideo && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      heroVideo.play().catch((error) => {
+        console.warn("Homepage tower video could not autoplay:", error);
+      });
+    }
   });
 })();

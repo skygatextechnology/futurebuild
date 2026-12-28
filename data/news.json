@@ -9,7 +9,8 @@
     "titleAr": "كيف تختار شركة المقاولات المناسبة",
     "descEn": "Key criteria for evaluating engineering capacity, safety records, and project delivery.",
     "descAr": "معايير أساسية لتقييم القدرة الهندسية وسجلات السلامة والتسليم.",
-    "img": "assets/images/news/article-01.webp"
+    "img": "assets/images/news/Choosing the Right Construction Contractor.png",
+    "imageFit": "contain"
   },
   {
     "id": "article-02",
@@ -21,7 +22,8 @@
     "titleAr": "دليل بناء الفلل في الإمارات",
     "descEn": "An overview of design approvals, structural phases, and turnkey timelines.",
     "descAr": "نظرة عامة على الموافقات الهندسية والمراحل الإنشائية والجدول الزمني.",
-    "img": "assets/images/news/article-02.webp"
+    "img": "assets/images/news/uae-villa-construction.webp",
+    "imageFit": "contain"
   },
   {
     "id": "article-03",
@@ -33,7 +35,7 @@
     "titleAr": "أهمية مراقبة الجودة في المشاريع الإنشائية",
     "descEn": "How proactive QA/QC inspections prevent rework and extend building lifespans.",
     "descAr": "كيف تمنع الفحوصات الاستباقية إعادة العمل وتطيل عمر المباني.",
-    "img": "assets/images/news/article-03.webp"
+    "img": "assets/images/news/Quality Control in Construction.webp"
   },
   {
     "id": "article-04",
@@ -45,7 +47,8 @@
     "titleAr": "تقنيات البناء المستدام",
     "descEn": "Energy-efficient materials, waste reduction, and green building coordination.",
     "descAr": "مواد موفرة للطاقة وتقليل النفايات وتنسيق المباني الخضراء.",
-    "img": "assets/images/news/article-04.webp"
+    "img": "assets/images/news/sustainable-construction-technologies.webp",
+    "imageFit": "contain"
   },
   {
     "id": "article-05",
@@ -57,7 +60,8 @@
     "titleAr": "أفضل ممارسات السلامة في مواقع البناء",
     "descEn": "Daily toolbox talks, PPE compliance, and hazard mitigation on active sites.",
     "descAr": "الاجتماعات اليومية للسلامة والالتزام بمعدات الوقاية وتقليل المخاطر.",
-    "img": "assets/images/news/article-05.webp"
+    "img": "assets/images/news/construction-safety-best-practices.webp",
+    "imageFit": "contain"
   },
   {
     "id": "article-06",
@@ -69,6 +73,7 @@
     "titleAr": "إدارة المشاريع الإنشائية بفعالية",
     "descEn": "Scheduling, BOQ tracking, and clear stakeholder communication.",
     "descAr": "الجدولة الزمنية ومتابعة جداول الكميات والتواصل الواضح.",
-    "img": "assets/images/news/article-06.webp"
+    "img": "assets/images/news/construction-project-management.webp",
+    "imageFit": "contain"
   }
 ]

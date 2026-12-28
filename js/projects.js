@@ -7,9 +7,55 @@
   let allProjects = [];
   let filteredProjects = [];
   let visibleCount = PAGE_SIZE;
+  let modalTrigger = null;
 
   function currentLang() {
     return document.documentElement.lang === "ar" ? "ar" : "en";
+  }
+
+  function setProjectImage(img, src) {
+    img.onerror = () => {
+      img.onerror = null;
+      img.src = "assets/images/banner.png";
+    };
+    img.src = src;
+  }
+
+  function renderProjectGallery(project, title) {
+    const gallery = Array.isArray(project.gallery) && project.gallery.length
+      ? project.gallery
+      : [project.coverImage];
+    const mainImage = document.getElementById("modal-image");
+    const thumbnails = document.getElementById("modal-thumbnails");
+
+    mainImage.alt = title;
+    setProjectImage(mainImage, gallery[0]);
+    thumbnails.replaceChildren();
+    thumbnails.hidden = gallery.length < 2;
+
+    gallery.forEach((src, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "project-modal__thumbnail";
+      button.setAttribute("aria-label", `View project image ${index + 1}`);
+      button.setAttribute("aria-pressed", index === 0 ? "true" : "false");
+
+      const image = document.createElement("img");
+      image.alt = "";
+      image.loading = "lazy";
+      setProjectImage(image, src);
+      button.appendChild(image);
+
+      button.addEventListener("click", () => {
+        mainImage.alt = `${title} - image ${index + 1}`;
+        setProjectImage(mainImage, src);
+        thumbnails.querySelectorAll("button").forEach((thumbnail) => {
+          thumbnail.setAttribute("aria-pressed", thumbnail === button ? "true" : "false");
+        });
+      });
+
+      thumbnails.appendChild(button);
+    });
   }
 
   function createProjectCard(project) {
@@ -17,18 +63,18 @@
     const isAr = lang === "ar";
 
     const article = document.createElement("article");
-    article.className = "card";
+    article.className = "card project-card";
 
     const media = document.createElement("div");
-    media.className = "card-media";
+    media.className = "project-card__media";
     const img = document.createElement("img");
-    img.src = project.coverImage;
     img.alt = isAr ? project.titleAr : project.titleEn;
     img.loading = "lazy";
+    setProjectImage(img, project.coverImage);
     media.appendChild(img);
 
     const body = document.createElement("div");
-    body.className = "card-body";
+    body.className = "project-card__body";
 
     const badgeRow = document.createElement("div");
     const badge = document.createElement("span");
@@ -40,14 +86,16 @@
     badgeRow.appendChild(badge);
 
     const h3 = document.createElement("h3");
+    h3.className = "project-card__title";
     h3.textContent = isAr ? project.titleAr : project.titleEn;
 
     const loc = document.createElement("p");
+    loc.className = "project-card__location";
     loc.textContent = isAr ? project.locationAr : project.locationEn;
 
     const btn = document.createElement("button");
     btn.type = "button";
-    btn.className = "btn btn-outline-dark btn-sm";
+    btn.className = "btn btn-outline-dark btn-sm project-card__button";
     btn.textContent = isAr ? "عرض التفاصيل" : "View Details";
     btn.addEventListener("click", () => openModal(project));
 
@@ -106,6 +154,7 @@
     const modal = document.getElementById("project-modal");
     if (!modal) return;
     const isAr = currentLang() === "ar";
+    modalTrigger = document.activeElement;
 
     document.getElementById("modal-title").textContent = isAr ? project.titleAr : project.titleEn;
     document.getElementById("modal-meta").textContent =
@@ -115,9 +164,7 @@
     document.getElementById("modal-duration").textContent = project.duration;
     document.getElementById("modal-client").textContent = project.client;
 
-    const img = document.getElementById("modal-image");
-    img.src = project.coverImage;
-    img.alt = isAr ? project.titleAr : project.titleEn;
+    renderProjectGallery(project, isAr ? project.titleAr : project.titleEn);
 
     const scopeList = document.getElementById("modal-scope");
     scopeList.innerHTML = "";
@@ -129,12 +176,19 @@
     });
 
     modal.hidden = false;
+    modal.querySelector(".modal-card").scrollTop = 0;
+    document.body.classList.add("modal-open");
     document.getElementById("modal-close")?.focus();
   }
 
   function closeModal() {
     const modal = document.getElementById("project-modal");
-    if (modal) modal.hidden = true;
+    if (modal && !modal.hidden) {
+      modal.hidden = true;
+      document.body.classList.remove("modal-open");
+      modalTrigger?.focus();
+      modalTrigger = null;
+    }
   }
 
   document.addEventListener("DOMContentLoaded", async () => {

@@ -18,9 +18,10 @@
     "descriptionAr": "وصف مشروع تجريبي. يُرجى استبداله بمعلومات الشركة الموثقة.",
     "scopeEn": ["Structural concrete works", "Architectural facade", "MEP rough-in", "External landscaping"],
     "scopeAr": ["أعمال الخرسانة الإنشائية", "الواجهات المعمارية", "تأسيس الكهروميكانيك", "تنسيق الموقع الخارجي"],
-    "coverImage": "assets/images/projects/residential-villa/project-01.webp",
+    "coverImage": "assets/images/projects/residential-villa/villa1.webp",
     "gallery": [
-      "assets/images/projects/residential-villa/project-01.webp"
+      "assets/images/projects/residential-villa/villa1.webp",
+      "assets/images/projects/residential-villa/villa2.webp"
     ],
     "featured": true,
     "demo": true
@@ -44,9 +45,10 @@
     "descriptionAr": "بيانات برج تجاري تجريبية. يُرجى استبدالها بنطاق المشروع المعتمد.",
     "scopeEn": ["Foundation & piling", "Post-tensioned slabs", "Curtain wall coordination", "Fire & life safety"],
     "scopeAr": ["الأساسات والأوتاد", "البلاطات سابقة الإجهاد", "تنسيق الواجهات الزجاجية", "أنظمة السلامة والحريق"],
-    "coverImage": "assets/images/projects/commercial-building/project-01.webp",
+    "coverImage": "assets/images/projects/commercial-building/commer1.webp",
     "gallery": [
-      "assets/images/projects/commercial-building/project-01.webp"
+      "assets/images/projects/commercial-building/commer1.webp",
+      "assets/images/projects/commercial-building/commer2.webp"
     ],
     "featured": true,
     "demo": true
@@ -70,9 +72,10 @@
     "descriptionAr": "منشأة لوجستية بهيكل فولاذي تجريبية. يُرجى استبدالها بالمواصفات المعتمدة.",
     "scopeEn": ["Heavy steel erection", "Super-flat industrial slab", "Loading dock bays", "HVAC ventilation"],
     "scopeAr": ["تركيب الهياكل الفولاذية", "أرضيات صناعية عالية الاستواء", "منصات التحميل", "التهوية والتكييف"],
-    "coverImage": "assets/images/projects/industrial-warehouse/project-01.webp",
+    "coverImage": "assets/images/projects/industrial-warehouse/ind2.webp",
     "gallery": [
-      "assets/images/projects/industrial-warehouse/project-01.webp"
+      "assets/images/projects/industrial-warehouse/ind2.webp",
+      "assets/images/projects/industrial-warehouse/ind1.webp"
     ],
     "featured": true,
     "demo": true
@@ -96,9 +99,10 @@
     "descriptionAr": "مشروع تشطيب داخلي متكامل تجريبي. يُرجى استبداله بالتفاصيل المعتمدة.",
     "scopeEn": ["Acoustic partitions", "Custom joinery", "Smart lighting & AV", "Authority sign-off"],
     "scopeAr": ["قواطع عازلة للصوت", "أعمال نجارة مخصصة", "إضاءة ذكية وأنظمة صوت", "اعتماد الجهات المختصة"],
-    "coverImage": "assets/images/projects/office-fitout/project-01.webp",
+    "coverImage": "assets/images/projects/office-fitout/fit1.webp",
     "gallery": [
-      "assets/images/projects/office-fitout/project-01.webp"
+      "assets/images/projects/office-fitout/fit1.webp",
+      "assets/images/projects/office-fitout/fit2.webp"
     ],
     "featured": true,
     "demo": true
